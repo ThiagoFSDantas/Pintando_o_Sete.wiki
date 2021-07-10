@@ -17,5 +17,5 @@
 ### Artista 2 
 
 ## Barroco
-### Artista 1
-### Artista 2  
+### Rembrandt
+### Diego Velazquez
