@@ -10,5 +10,6 @@ Ano de Falecimento: 1973
 
 Quadro
 ![](https://cdn.culturagenial.com/imagens/guernica-cke.jpg)
+
 Nome do Quadro: Guarnica
 Localização: Museu Nacional Centro de Arte Reina Sofia
