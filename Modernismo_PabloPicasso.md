@@ -8,7 +8,7 @@ Nome do Artista: Pablo Picasso
 Ano de nascimento: 1881
 Ano de Falecimento: 1973 
 
-Quadro
+Quadro;
 ![](https://cdn.culturagenial.com/imagens/guernica-cke.jpg)
 
 Nome do Quadro: Guarnica
